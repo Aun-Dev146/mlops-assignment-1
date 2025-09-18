@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/pc/Desktop/MLops_Assignment%231/mlops-assignment-1/notebooks/mlruns/932599078037200473/af40a11b266b4d0185af6d23f3aa7bb4/artifacts
+end_time: 1758210537508
+entry_point_name: ''
+experiment_id: '932599078037200473'
+lifecycle_stage: active
+run_id: af40a11b266b4d0185af6d23f3aa7bb4
+run_name: Logistic Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758210528380
+status: 3
+tags: []
+user_id: pc

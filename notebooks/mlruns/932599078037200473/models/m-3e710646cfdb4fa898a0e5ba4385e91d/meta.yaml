@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/pc/Desktop/MLops_Assignment%231/mlops-assignment-1/notebooks/mlruns/932599078037200473/models/m-3e710646cfdb4fa898a0e5ba4385e91d/artifacts
+creation_timestamp: 1758210543169
+experiment_id: '932599078037200473'
+last_updated_timestamp: 1758210547819
+model_id: m-3e710646cfdb4fa898a0e5ba4385e91d
+model_type: null
+name: SVM
+source_run_id: b2b66b50dbc1400cb1dcf97a0d5b25e6
+status: 2
+status_message: null

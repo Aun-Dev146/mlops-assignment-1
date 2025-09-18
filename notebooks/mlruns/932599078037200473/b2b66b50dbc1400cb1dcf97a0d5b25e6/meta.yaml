@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/pc/Desktop/MLops_Assignment%231/mlops-assignment-1/notebooks/mlruns/932599078037200473/b2b66b50dbc1400cb1dcf97a0d5b25e6/artifacts
+end_time: 1758210547835
+entry_point_name: ''
+experiment_id: '932599078037200473'
+lifecycle_stage: active
+run_id: b2b66b50dbc1400cb1dcf97a0d5b25e6
+run_name: SVM
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758210542995
+status: 3
+tags: []
+user_id: pc

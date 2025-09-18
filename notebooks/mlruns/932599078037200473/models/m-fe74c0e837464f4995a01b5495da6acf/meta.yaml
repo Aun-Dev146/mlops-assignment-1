@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/pc/Desktop/MLops_Assignment%231/mlops-assignment-1/notebooks/mlruns/932599078037200473/models/m-fe74c0e837464f4995a01b5495da6acf/artifacts
+creation_timestamp: 1758210537768
+experiment_id: '932599078037200473'
+last_updated_timestamp: 1758210542964
+model_id: m-fe74c0e837464f4995a01b5495da6acf
+model_type: null
+name: Random_Forest
+source_run_id: 0ac73a070a304e4eb36f27782405bc08
+status: 2
+status_message: null

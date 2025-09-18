@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/pc/Desktop/MLops_Assignment%231/mlops-assignment-1/notebooks/mlruns/932599078037200473/models/m-73cf28ddd3ff430481d6d7ec9f906b7a/artifacts
+creation_timestamp: 1758210528585
+experiment_id: '932599078037200473'
+last_updated_timestamp: 1758210537493
+model_id: m-73cf28ddd3ff430481d6d7ec9f906b7a
+model_type: null
+name: Logistic_Regression
+source_run_id: af40a11b266b4d0185af6d23f3aa7bb4
+status: 2
+status_message: null

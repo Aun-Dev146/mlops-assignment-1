@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/pc/Desktop/MLops_Assignment%231/mlops-assignment-1/notebooks/mlruns/932599078037200473/5267ccfcf12f4255a0bd2985dcca3be2/artifacts
+end_time: 1758207518253
+entry_point_name: ''
+experiment_id: '932599078037200473'
+lifecycle_stage: active
+run_id: 5267ccfcf12f4255a0bd2985dcca3be2
+run_name: Random Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758207513470
+status: 3
+tags: []
+user_id: pc
